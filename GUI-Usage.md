@@ -9,7 +9,7 @@ The Windows GUI (built with PowerShell and Windows Forms) provides:
 
 ## Screenshots
 
-_Add screenshots here as your project evolves._
+<img width="786" height="996" alt="image" src="https://github.com/user-attachments/assets/1633fcdc-fd2f-4b6a-9765-dac7ec5a03da" />
 
 ## Tips
 
