@@ -7,10 +7,16 @@
 - Example:
     ```powershell
     @{
-        Pis = @(
+        Servers = @(
             @{
                 Name = "Pi1"
                 Host = "192.168.1.10"
+                User = "pi"
+                Password = "raspberry"
+            },
+            @{
+                Name = "Pi2"
+                Host = "192.168.1.11"
                 User = "pi"
                 Password = "raspberry"
             }
