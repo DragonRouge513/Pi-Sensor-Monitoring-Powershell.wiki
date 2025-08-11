@@ -13,12 +13,14 @@
                 Host = "192.168.1.10"
                 User = "pi"
                 Password = "raspberry"
+                Location = "Unknown"
             },
             @{
                 Name = "Pi2"
                 Host = "192.168.1.11"
                 User = "pi"
                 Password = "raspberry"
+                Location = "Unknown"
             }
         )
         SensorLimits = @{
