@@ -11,4 +11,4 @@ You can add new sensor scripts and integrate them into the toolkit.
 
 ## Example
 
-- See `read_temp.py` and `read_hum.py` for reference.
+- See `read_temp.py` and `read_gyro.py` for reference.
