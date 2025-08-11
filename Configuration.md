@@ -24,6 +24,8 @@
         SensorLimits = @{
             Temperature = @{ Min = 0; Max = 50 }
             Humidity = @{ Min = 20; Max = 80 }
+            Pres = @{ Min = 990; Max = 1030 }
+
         }
     }
     ```
